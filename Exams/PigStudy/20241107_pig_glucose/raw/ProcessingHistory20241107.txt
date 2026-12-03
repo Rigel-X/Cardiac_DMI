@@ -1,0 +1,75 @@
+16:13:50 - Reading DMIWizard MRSI data file:
+16:13:50 - F:\CVData\DMI\202411077_pig_glucose\raw\DMI.conv
+16:13:50 - Reading DMIWizard MRSI data file completed.
+
+16:13:50 - Reading DMIWizard 3D MRSI parameters from F:\CVData\DMI\202411077_pig_glucose\raw\DMI.par
+16:13:50 - [FOV1, FOV2, FOV3] = [ 400, 400, 30] mm
+16:13:50 - [np1, np2, np3] = [ 16, 16, 1]
+16:13:50 - Spectral width = 1 kHz
+16:13:50 - Number of acquisition points = 256
+16:13:50 - Number of averages = 1
+16:13:50 - Number of receivers = 1
+16:13:50 - Larmor frequency = 18.93 MHz
+
+
+
+
+16:13:50 - Force k-space sampling to Cubic-linear for DMIWizard data
+
+16:13:50 - Acquisition order [X, Y, Z] = [ 1, 2, 3]
+16:13:50 - K-space flip [X, Y, Z] = [ 0, 0, 0] (0 = no, 1 = yes)
+
+16:13:53 - Spatial 3D FFT.
+16:13:53 - Spectral 1D FFT with:
+16:13:53 - Spectral width  = 1 kHz
+16:13:53 - Line broadening = 1 Hz
+16:13:53 - Spectral points = 2048
+16:13:53 - Creating inclusion map based on 15% amplitude threshold.
+
+16:14:39 - Starting automatic phase correction of all voxels over frequency range [-0.07735 .. 0.05493] kHz.
+16:14:41 - Automatic phase correction completed.
+
+16:16:07 - Starting automatic phase correction of all voxels over frequency range [-0.02517 .. 0.005437] kHz.
+16:16:08 - Automatic phase correction completed.
+
+16:16:14 - Starting automatic phase correction of all voxels over frequency range [-0.02315 .. 0.01519] kHz.
+16:16:16 - Automatic phase correction completed.
+
+16:16:21 - Starting automatic phase correction of all voxels over frequency range [-0.03459 .. 0.009809] kHz.
+16:16:23 - Automatic phase correction completed.
+
+16:16:31 - Starting automatic phase correction of all voxels over frequency range [-0.02416 .. -0.02382] kHz.
+16:16:33 - Automatic phase correction completed.
+
+16:16:37 - Starting automatic phase correction of all voxels over frequency range [-0.02618 .. 0.00611] kHz.
+16:16:39 - Automatic phase correction completed.
+
+16:16:44 - Starting automatic phase correction of all voxels over frequency range [-0.0208 .. 0.0003924] kHz.
+16:16:46 - Automatic phase correction completed.
+
+16:16:49 - Apply spatial MRSI grid shift [ -0.1, 0, 0].
+16:16:49 - Spatial 3D FFT.
+16:16:49 - Spectral 1D FFT with:
+16:16:49 - Spectral width  = 1 kHz
+16:16:49 - Line broadening = 1 Hz
+16:16:49 - Spectral points = 2048
+16:16:49 - Creating inclusion map based on 15% amplitude threshold.
+
+16:17:49 - Starting automatic phase correction of all voxels over frequency range [-0.008688 .. 0.007119] kHz.
+16:17:51 - Automatic phase correction completed.
+
+16:18:10 - Starting automatic phase correction of all voxels over frequency range [-0.0134 .. 0.007791] kHz.
+16:18:12 - Automatic phase correction completed.
+
+16:27:14 - Starting automatic phase correction of all voxels over frequency range [-0.02713 .. 0.01906] kHz.
+16:27:16 - Automatic phase correction completed.
+
+16:28:01 - Starting automatic phase correction of all voxels over frequency range [-0.04283 .. 0.02399] kHz.
+16:28:03 - Automatic phase correction completed.
+
+16:28:07 - Starting automatic phase correction of all voxels over frequency range [-0.04238 .. 0.02444] kHz.
+16:28:09 - Automatic phase correction completed.
+
+16:28:16 - Starting automatic phase correction of all voxels over frequency range [-0.03161 .. 0.01099] kHz.
+16:28:18 - Automatic phase correction completed.
+

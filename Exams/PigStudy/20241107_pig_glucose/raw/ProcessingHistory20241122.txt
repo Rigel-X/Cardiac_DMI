@@ -1,0 +1,46 @@
+11:07:24 - Reading DMIWizard MRSI data file:
+11:07:24 - F:\CVData\DMI\202411077_pig_glucose\raw\DMI.conv
+11:07:24 - Reading DMIWizard MRSI data file completed.
+
+11:07:24 - Reading DMIWizard 3D MRSI parameters from F:\CVData\DMI\202411077_pig_glucose\raw\DMI.par
+11:07:24 - [FOV1, FOV2, FOV3] = [ 400, 400, 30] mm
+11:07:24 - [np1, np2, np3] = [ 16, 16, 1]
+11:07:24 - Spectral width = 1 kHz
+11:07:24 - Number of acquisition points = 256
+11:07:24 - Number of averages = 1
+11:07:24 - Number of receivers = 1
+11:07:24 - Larmor frequency = 18.93 MHz
+
+
+
+
+11:07:24 - Force k-space sampling to Cubic-linear for DMIWizard data
+
+11:07:24 - Acquisition order [X, Y, Z] = [ 1, 2, 3]
+11:07:24 - K-space flip [X, Y, Z] = [ 0, 0, 0] (0 = no, 1 = yes)
+
+11:07:29 - Spatial 3D FFT.
+11:07:29 - Spectral 1D FFT with:
+11:07:29 - Spectral width  = 1 kHz
+11:07:29 - Line broadening = 1 Hz
+11:07:29 - Spectral points = 2048
+11:07:29 - Creating inclusion map based on 15% amplitude threshold.
+
+11:07:40 - Spatial 3D FFT.
+11:07:40 - Spectral 1D FFT with:
+11:07:40 - Spectral width  = 1 kHz
+11:07:40 - Line broadening = 1 Hz
+11:07:40 - Spectral points = 2048
+11:07:40 - Creating inclusion map based on 15% amplitude threshold.
+
+11:08:21 - Start linear prediction with 4 data points.
+11:08:24 - Linear prediction completed for 256 MRSI voxels.
+11:08:24 - Linear-prediction corrected FID written to F:\CVData\DMI\202411077_pig_glucose\raw\fid_20241122.lpp
+11:08:24 - Linear-prediction corrected FID parameters written to F:\CVData\DMI\202411077_pig_glucose\raw\fid_20241122.par
+
+11:09:20 - Starting automatic phase correction of all voxels over frequency range [-0.03868 .. 0.02052] kHz.
+11:09:21 - Automatic phase correction completed.
+
+14:08:47 - Starting automatic phase correction of all voxels over frequency range [-0.03666 .. 0.0111] kHz.
+14:08:48 - Automatic phase correction completed.
+
