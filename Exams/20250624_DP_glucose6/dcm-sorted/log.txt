@@ -1,0 +1,11 @@
+Log file created on 14-Aug-2025 22:09:11
+
+Found 601 files.
+Copying files (1/3).
+Checking files (Pass 2/3).
+Ignored file:F:\CVData\DMI\20250624_DP_glucose_wbaseLine\dcm\folders.cache.
+Sorting files (Pass 3/3).
+Creating thumbnails in F:\CVData\DMI\20250624_DP_glucose_wbaseLine\dcm-sorted\20250624_DP-20250624\20250624-0009
+Non unique sorting order detected.
+Creating thumbnails in F:\CVData\DMI\20250624_DP_glucose_wbaseLine\dcm-sorted\20250624_DP-20250624\20XXXXXX-0009
+Done.
