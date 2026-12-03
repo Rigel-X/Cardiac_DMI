@@ -1,0 +1,14 @@
+# not uploaded
+/Test/
+.DS_Store
+*.asv
+*.m~
+# over GitHub's 100 MB file limit
+/Exams/20240802_HK_glucose1/raw/rest/meas_MID00035_FID16012_trufi_SAX_cine_3AVE_FOV500.dat
+/Exams/20240905_SN_glucose3/raw/rest/meas_MID00105_FID17275_trufi_SAX_cine_3AVE_FOV500.dat
+/Exams/20241016_DS_glucose4/raw/rest/EX4_trufi_axial_cine_3AVE_FOV500_12SLC.dat
+/Exams/20241016_DS_glucose4/raw/rest/EX7_trufi_SAX_cine_3AVE_FOV500_12SLC.dat
+/Exams/PigStudy/20250116_pig_glucose/raw/meas_MID00077_FID24131_t1_tse_tra_3mm_structural.dat
+/Exams/PigStudy/20250206_pig/raw/meas_MID00170_FID25144_ME2GRE_dTE2_map500.dat
+/Exams/PigStudy/20261110_DMIpigPAD_4chan/meas_MID00177_FID10770_DMI_bSSFP_240.dat
+/Exams/PigStudy/20261110_DMIpigPAD_4chan/meas_MID00183_FID10776_DMI_bSSFP_240.dat
