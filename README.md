@@ -39,4 +39,4 @@ DMI_GUI
 
 ## Data
 
-`Exams/<date>_<subject>_<study>/` holds `raw/` (Siemens twix `.dat`) and `dcm/` (¹H DICOM). Raw files over 100 MB are not in this repository (see `.gitignore`). `AHAdata.xlsx` lists the scans used.
+`Exams/<date>_<subject>_<study>/` holds `raw/` (Siemens twix `.dat`) and `dcm/` (¹H DICOM). `AHAdata.xlsx` lists the scans used.
