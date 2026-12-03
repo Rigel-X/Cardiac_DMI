@@ -1,0 +1,35 @@
+13:23:16 - Reading DMIWizard MRSI data file:
+13:23:16 - F:\CVData\DMI\20260312_pig\raw\DMI.par
+13:23:17 - Reading DMIWizard MRSI data file completed.
+
+13:23:17 - Reading DMIWizard 3D MRSI parameters from F:\CVData\DMI\20260312_pig\raw\DMI.par
+13:23:17 - [FOV1, FOV2, FOV3] = [ 400, 400, 30] mm
+13:23:17 - [np1, np2, np3] = [ 16, 16, 1]
+13:23:17 - Spectral width = 1 kHz
+13:23:17 - Number of acquisition points = 1024
+13:23:17 - Number of averages = 1
+13:23:17 - Number of receivers = 1
+13:23:17 - Larmor frequency = 18.93 MHz
+
+
+
+
+13:23:17 - Force k-space sampling to Cubic-linear for DMIWizard data
+
+13:23:17 - Acquisition order [X, Y, Z] = [ 1, 2, 3]
+13:23:17 - K-space flip [X, Y, Z] = [ 0, 0, 0] (0 = no, 1 = yes)
+
+13:23:25 - Spatial 3D FFT.
+13:23:25 - Spectral 1D FFT with:
+13:23:25 - Spectral width  = 1 kHz
+13:23:25 - Line broadening = 1 Hz
+13:23:25 - Spectral points = 2048
+13:23:25 - Creating inclusion map based on 15% amplitude threshold.
+
+13:23:30 - Spatial 3D FFT.
+13:23:30 - Spectral 1D FFT with:
+13:23:30 - Spectral width  = 1 kHz
+13:23:30 - Line broadening = 1 Hz
+13:23:30 - Spectral points = 2048
+13:23:30 - Creating inclusion map based on 15% amplitude threshold.
+

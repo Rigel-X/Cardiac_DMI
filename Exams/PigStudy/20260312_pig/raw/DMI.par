@@ -1,0 +1,12 @@
+FOV1 = 400
+FOV2 = 400
+FOV3 = 30
+np1  = 16
+np2  = 16
+np3  = 1
+sw   = 1
+np   = 1024
+npb  = 0
+nav  = 1
+nrec = 1
+nu0  = 18.93
