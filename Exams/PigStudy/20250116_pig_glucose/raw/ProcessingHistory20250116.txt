@@ -1,0 +1,74 @@
+21:49:59 - Reading DMIWizard MRSI data file:
+21:49:59 - F:\CVData\DMI\20250116_pig_glucose\raw\DMI.conv
+21:49:59 - Reading DMIWizard MRSI data file completed.
+
+21:49:59 - Reading DMIWizard 3D MRSI parameters from F:\CVData\DMI\20250116_pig_glucose\raw\DMI.par
+21:49:59 - [FOV1, FOV2, FOV3] = [ 400, 400, 30] mm
+21:49:59 - [np1, np2, np3] = [ 16, 16, 1]
+21:49:59 - Spectral width = 1 kHz
+21:49:59 - Number of acquisition points = 256
+21:49:59 - Number of averages = 1
+21:49:59 - Number of receivers = 1
+21:49:59 - Larmor frequency = 18.93 MHz
+
+
+
+
+21:49:59 - Force k-space sampling to Cubic-linear for DMIWizard data
+
+21:49:59 - Acquisition order [X, Y, Z] = [ 1, 2, 3]
+21:49:59 - K-space flip [X, Y, Z] = [ 0, 0, 0] (0 = no, 1 = yes)
+
+21:50:03 - Spatial 3D FFT.
+21:50:03 - Spectral 1D FFT with:
+21:50:03 - Spectral width  = 1 kHz
+21:50:03 - Line broadening = 1 Hz
+21:50:03 - Spectral points = 2048
+21:50:03 - Creating inclusion map based on 15% amplitude threshold.
+
+21:50:45 - Starting automatic phase correction of all voxels over frequency range [-0.05043 .. 0.04382] kHz.
+21:50:47 - Automatic phase correction completed.
+
+21:55:12 - Generating parameter maps between [-0.0111 .. 0.00639] kHz
+21:55:13 - Metabolic M0 map written to disk in:
+21:55:13 - F:\CVData\DMI\20250116_pig_glucose\raw\maps\text\MetabolicMap_16x16_Zslice1_water
+
+21:55:13 - F:\CVData\DMI\20250116_pig_glucose\raw\maps\dicom\MetabolicMap_16x16_Zslice1_water.dcm
+
+21:57:13 - Generating parameter maps between [-0.075 .. -0.05818] kHz
+21:57:14 - Metabolic M0 map written to disk in:
+21:57:14 - F:\CVData\DMI\20250116_pig_glucose\raw\maps\text\MetabolicMap_16x16_Zslice1_water
+
+21:57:14 - F:\CVData\DMI\20250116_pig_glucose\raw\maps\dicom\MetabolicMap_16x16_Zslice1_water.dcm
+
+21:58:17 - Generating parameter maps between [-0.02522 .. -0.01043] kHz
+21:58:17 - Metabolic M0 map written to disk in:
+21:58:17 - F:\CVData\DMI\20250116_pig_glucose\raw\maps\text\MetabolicMap_16x16_Zslice1_water
+
+21:58:17 - F:\CVData\DMI\20250116_pig_glucose\raw\maps\dicom\MetabolicMap_16x16_Zslice1_water.dcm
+
+11:08:57 - Spatial 3D FFT.
+11:08:57 - Spectral 1D FFT with:
+11:08:57 - Spectral width  = 2 kHz
+11:08:57 - Line broadening = 1 Hz
+11:08:57 - Spectral points = 2048
+11:08:57 - Creating inclusion map based on 80% amplitude threshold.
+
+11:09:06 - Generating parameter maps between [-0.008408 .. 0.005045] kHz
+11:09:07 - Metabolic M0 map written to disk in:
+11:09:07 - F:\CVData\DMI\20250116_pig_glucose\raw\maps\text\MetabolicMap_16x16_Zslice1_water
+
+11:09:07 - F:\CVData\DMI\20250116_pig_glucose\raw\maps\dicom\MetabolicMap_16x16_Zslice1_water.dcm
+
+11:09:45 - Generating parameter maps between [0.05684 .. 0.07029] kHz
+11:09:45 - Metabolic M0 map written to disk in:
+11:09:45 - F:\CVData\DMI\20250116_pig_glucose\raw\maps\text\MetabolicMap_16x16_Zslice1_water
+
+11:09:45 - F:\CVData\DMI\20250116_pig_glucose\raw\maps\dicom\MetabolicMap_16x16_Zslice1_water.dcm
+
+11:09:56 - Generating parameter maps between [-0.07769 .. -0.06424] kHz
+11:09:56 - Metabolic M0 map written to disk in:
+11:09:56 - F:\CVData\DMI\20250116_pig_glucose\raw\maps\text\MetabolicMap_16x16_Zslice1_water
+
+11:09:56 - F:\CVData\DMI\20250116_pig_glucose\raw\maps\dicom\MetabolicMap_16x16_Zslice1_water.dcm
+
