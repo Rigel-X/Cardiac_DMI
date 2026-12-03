@@ -1,0 +1,64 @@
+12:08:42 - Reading DMIWizard MRSI data file:
+12:08:42 - F:\CVData\DMI\20250206_pig\raw\DMI.conv
+12:08:42 - Reading DMIWizard MRSI data file completed.
+
+12:08:42 - Reading DMIWizard 3D MRSI parameters from F:\CVData\DMI\20250206_pig\raw\DMI.par
+12:08:42 - [FOV1, FOV2, FOV3] = [ 400, 400, 30] mm
+12:08:42 - [np1, np2, np3] = [ 16, 16, 1]
+12:08:42 - Spectral width = 1 kHz
+12:08:42 - Number of acquisition points = 256
+12:08:42 - Number of averages = 1
+12:08:42 - Number of receivers = 1
+12:08:42 - Larmor frequency = 18.93 MHz
+
+
+
+
+12:08:42 - Force k-space sampling to Cubic-linear for DMIWizard data
+
+12:08:42 - Acquisition order [X, Y, Z] = [ 1, 2, 3]
+12:08:42 - K-space flip [X, Y, Z] = [ 0, 0, 0] (0 = no, 1 = yes)
+
+12:08:47 - Spatial 3D FFT.
+12:08:47 - Spectral 1D FFT with:
+12:08:47 - Spectral width  = 1 kHz
+12:08:47 - Line broadening = 1 Hz
+12:08:47 - Spectral points = 2048
+12:08:47 - Creating inclusion map based on 15% amplitude threshold.
+
+12:09:12 - Starting automatic phase correction of all voxels over frequency range [-0.1099 .. 0.02466] kHz.
+12:09:14 - Automatic phase correction completed.
+
+12:09:58 - Starting automatic phase correction of all voxels over frequency range [-0.06558 .. 0.01244] kHz.
+12:09:59 - Automatic phase correction completed.
+
+12:14:23 - Generating parameter maps between [-0.05415 .. -0.03733] kHz
+12:14:24 - Metabolic M0 map written to disk in:
+12:14:24 - F:\CVData\DMI\20250206_pig\raw\maps\text\MetabolicMap_16x16_Zslice1_water
+
+12:14:24 - F:\CVData\DMI\20250206_pig\raw\maps\dicom\MetabolicMap_16x16_Zslice1_water.dcm
+
+12:15:14 - Starting automatic phase correction of all voxels over frequency range [-0.0898 .. 0.05348] kHz.
+12:15:16 - Automatic phase correction completed.
+
+12:15:24 - Starting automatic phase correction of all voxels over frequency range [-0.09182 .. -0.01973] kHz.
+12:15:26 - Automatic phase correction completed.
+
+12:16:08 - Generating parameter maps between [-0.02052 .. 0.01581] kHz
+12:16:09 - Metabolic M0 map written to disk in:
+12:16:09 - F:\CVData\DMI\20250206_pig\raw\maps\text\MetabolicMap_16x16_Zslice1_water
+
+12:16:09 - F:\CVData\DMI\20250206_pig\raw\maps\dicom\MetabolicMap_16x16_Zslice1_water.dcm
+
+12:17:08 - Generating parameter maps between [-0.06693 .. -0.02724] kHz
+12:17:08 - Metabolic M0 map written to disk in:
+12:17:08 - F:\CVData\DMI\20250206_pig\raw\maps\text\MetabolicMap_16x16_Zslice1_water
+
+12:17:08 - F:\CVData\DMI\20250206_pig\raw\maps\dicom\MetabolicMap_16x16_Zslice1_water.dcm
+
+12:17:26 - Generating parameter maps between [-0.05751 .. -0.038] kHz
+12:17:26 - Metabolic M0 map written to disk in:
+12:17:26 - F:\CVData\DMI\20250206_pig\raw\maps\text\MetabolicMap_16x16_Zslice1_water
+
+12:17:26 - F:\CVData\DMI\20250206_pig\raw\maps\dicom\MetabolicMap_16x16_Zslice1_water.dcm
+
